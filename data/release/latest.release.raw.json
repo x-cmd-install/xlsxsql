@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7934907,
       "digest": "sha256:91c07b03a1136b743516329d168932be961e3a8898defb465e071c1da85f5881",
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2026-05-22T05:30:33Z",
       "updated_at": "2026-05-22T05:30:34Z",
       "browser_download_url": "https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Darwin_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7630852,
       "digest": "sha256:a80f21b8350d20af648314bb69fd21df4e9985a89736e6ddeea155912f37cf60",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-05-22T05:30:34Z",
       "updated_at": "2026-05-22T05:30:35Z",
       "browser_download_url": "https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_linux_arm64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7636435,
       "digest": "sha256:3af083d2c81e40846fa9fab7bc889acb3cfac402e940c275cdc9dc5f1da02c2f",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-05-22T05:30:32Z",
       "updated_at": "2026-05-22T05:30:33Z",
       "browser_download_url": "https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Linux_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 8319293,
       "digest": "sha256:b8449eebd9b9ee5b225f95b70416f5bc6b65f78f65e5e7fd7eda532fdc641446",
-      "download_count": 114,
+      "download_count": 115,
       "created_at": "2026-05-22T05:30:33Z",
       "updated_at": "2026-05-22T05:30:34Z",
       "browser_download_url": "https://github.com/noborus/xlsxsql/releases/download/v0.5.3/xlsxsql_0.5.3_Linux_x86_64.tar.gz"
