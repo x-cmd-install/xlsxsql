@@ -43,6 +43,17 @@
     - xiaoxiangmoe@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: xlsxsql
+  visiblename: xlsxsql
+  version: 0.5.3
+  origversion: null
+  status: newest
+  summary: CLI tool that executes SQL queries on various files including xlsx files and outputs the results to various files
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: xlsxsql
   visiblename: xlsxsql
