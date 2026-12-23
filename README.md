@@ -35,7 +35,7 @@ Total: **955** lines of code across **11** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 117 · **Forks**: 4 · **Open issues**: 1 · **Contributors**: 1
+- **Stars**: 118 · **Forks**: 4 · **Open issues**: 1 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **955** lines of code across **11** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 2 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-23 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-25 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 360d | 2025-12-27 | 5 | 11 | 0 | 1 | 0 | 15 |
-| last720d | 2025-01-01 | 5 | 11 | 0 | 1 | 0 | 27 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-24 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-26 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 360d | 2025-12-28 | 5 | 11 | 0 | 1 | 0 | 15 |
+| last720d | 2025-01-02 | 5 | 11 | 0 | 1 | 0 | 27 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for xlsxsql lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:54Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:45:18Z._
